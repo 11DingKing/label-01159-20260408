@@ -1,0 +1,18 @@
+services:
+  traffic-consultation:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: traffic-consultation
+    stdin_open: true
+    tty: true
+    volumes:
+      - traffic-data:/app/data
+      - traffic-logs:/app/logs
+    restart: "no"
+
+volumes:
+  traffic-data:
+    driver: local
+  traffic-logs:
+    driver: local

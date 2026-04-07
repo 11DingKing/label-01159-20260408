@@ -1,0 +1,62 @@
+# ===== C++ =====
+# 编译输出
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.so
+*.dylib
+*.dll
+
+# 构建目录
+build/
+cmake-build-*/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# ===== 数据文件 =====
+# 运行时生成的数据文件
+backend/data/cities.dat
+backend/data/trains.dat
+
+# ===== Docker =====
+.docker/
+
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ===== Windows =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===== Linux =====
+*~
+
+# ===== 日志 =====
+*.log
+logs/
+backend/logs/
+
+# ===== 临时文件 =====
+tmp/
+temp/
+*.tmp
+*.temp
